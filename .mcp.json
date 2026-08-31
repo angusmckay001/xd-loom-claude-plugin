@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xd-loom": {
+      "type": "http",
+      "url": "https://xdloom.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+name: Validate Claude plugin
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24.10.0
+
+      - name: Test plugin package
+        run: node --test plugin.test.mjs
+
+      - name: Validate Claude plugin
+        run: npx --yes @anthropic-ai/claude-code@2.1.174 plugin validate . --strict

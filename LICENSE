@@ -1,0 +1,74 @@
+X/D LOOM PLUGIN LICENSE AGREEMENT
+
+Copyright (c) 2026 X/D Loom. All rights reserved.
+
+This agreement applies to the X/D Loom agent plugin, Visual Studio Code
+extension, skills, instructions, documentation, and related files distributed
+with them (the "Software"). By downloading, installing, accessing, or using the
+Software, you agree to this agreement. If you do not agree, do not use the
+Software.
+
+1. Licence grant
+
+Subject to this agreement and the X/D Loom Terms of Service, X/D Loom grants
+you a limited, revocable, non-exclusive, non-transferable, and non-sublicensable
+licence to install and use an unmodified official copy of the Software solely
+to access and use the X/D Loom service for your personal or internal business
+purposes.
+
+2. Restrictions
+
+Except where applicable law does not permit the restriction, you must not:
+
+- copy the Software other than as technically necessary to install it or make
+  one backup copy;
+- modify, adapt, translate, or create derivative works of the Software;
+- distribute, publish, sublicense, sell, rent, lease, or otherwise make the
+  Software available to another person;
+- reverse engineer, decompile, or disassemble the Software;
+- remove or alter copyright, licence, attribution, or trademark notices;
+- bypass authentication, access controls, usage limits, or security features;
+  or
+- use the Software or non-public X/D Loom interfaces to develop or support a
+  product whose primary purpose competes with X/D Loom.
+
+3. Ownership
+
+The Software is licensed, not sold. X/D Loom and its licensors retain all
+right, title, and interest in the Software and all associated intellectual
+property rights. No rights are granted except those expressly stated in this
+agreement. Separately licensed third-party components remain subject to their
+applicable licences.
+
+4. X/D Loom service
+
+The Software does not itself grant access to the X/D Loom service. An X/D Loom
+account, authentication, and an eligible service plan may be required. The
+X/D Loom Terms of Service and Privacy Policy also apply:
+
+https://xdloom.com/terms-of-service
+https://xdloom.com/privacy-policy
+
+5. Updates and termination
+
+X/D Loom may update or discontinue the Software. This licence terminates
+automatically if you breach this agreement. On termination, you must stop using
+and delete all copies of the Software in your possession or control.
+
+6. Warranty and liability
+
+To the maximum extent permitted by law, the Software is provided "as is" and
+without warranties not expressly required by law. To the maximum extent
+permitted by law, X/D Loom is not liable for indirect, incidental, special,
+consequential, or exemplary loss arising from the Software.
+
+Nothing in this agreement excludes, restricts, or modifies any guarantee,
+right, remedy, or liability that cannot lawfully be excluded, restricted, or
+modified, including applicable rights under the Australian Consumer Law.
+
+7. Governing law
+
+This agreement is governed by the laws of Victoria, Australia. The courts of
+Victoria, Australia have non-exclusive jurisdiction.
+
+Questions about this licence may be sent to support@xdloom.com.
