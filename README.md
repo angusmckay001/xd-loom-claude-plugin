@@ -34,9 +34,9 @@ monorepo. Only the Claude manifest, remote connector reference, diagram skill,
 tests, documentation, and license are published here.
 
 Official releases are written by the private repository's GitHub Actions deploy
-key. Pull requests are welcome for discussion, but changes must be applied to
-the canonical source before the next automated publication or they will be
-replaced.
+key. Report problems through GitHub Issues or X/D Loom support. Direct changes
+to this generated repository will be replaced by the next automated
+publication.
 
 ## License
 
