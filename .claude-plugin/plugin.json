@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "xd-loom",
   "displayName": "X/D Loom",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create, inspect, safely edit, render, and export automotive wiring diagrams in X/D Loom.",
   "author": {
     "name": "X/D Loom",
@@ -10,8 +10,8 @@
     "url": "https://xdloom.com"
   },
   "homepage": "https://xdloom.com/guides/mcp",
-  "repository": "https://github.com/angusmckay001/xd-loom-claude-plugin",
-  "license": "LicenseRef-XDLoom-Plugin",
+  "repository": "https://github.com/angusmckay001/xd-loom-agent-plugin",
+  "license": "LicenseRef-XDLoom-Proprietary",
   "keywords": [
     "automotive",
     "electrical",

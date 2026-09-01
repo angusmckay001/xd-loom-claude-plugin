@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xd-loom",
+  "version": "1.0.1",
+  "description": "Create, inspect, edit, render, and export X/D Loom automotive wiring diagrams through the production MCP server.",
+  "author": {
+    "name": "X/D Loom",
+    "email": "support@xdloom.com",
+    "url": "https://xdloom.com"
+  },
+  "homepage": "https://xdloom.com/guides/mcp",
+  "repository": "https://github.com/angusmckay001/xd-loom-agent-plugin",
+  "license": "LicenseRef-XDLoom-Proprietary",
+  "keywords": [
+    "automotive",
+    "copilot",
+    "electrical",
+    "mcp",
+    "wiring-diagrams"
+  ]
+}

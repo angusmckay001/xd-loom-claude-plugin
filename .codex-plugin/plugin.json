@@ -1,0 +1,39 @@
+{
+  "name": "xd-loom",
+  "version": "1.0.1",
+  "description": "Create, inspect, and safely edit automotive wiring diagrams in X/D Loom from ChatGPT and Codex.",
+  "author": {
+    "name": "X/D Loom",
+    "email": "support@xdloom.com",
+    "url": "https://xdloom.com"
+  },
+  "homepage": "https://xdloom.com/guides/mcp",
+  "keywords": [
+    "automotive",
+    "electrical",
+    "wiring-diagrams"
+  ],
+  "interface": {
+    "displayName": "X/D Loom",
+    "shortDescription": "Design automotive wiring",
+    "longDescription": "Create, inspect, and safely edit automotive wiring diagrams in X/D Loom from ChatGPT and Codex.",
+    "developerName": "X/D Loom",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://xdloom.com",
+    "privacyPolicyURL": "https://xdloom.com/privacy-policy",
+    "termsOfServiceURL": "https://xdloom.com/terms-of-service",
+    "defaultPrompt": [
+      "Show my wiring diagrams and open the latest one.",
+      "Create a fused relay circuit for a light bar.",
+      "Review this wiring page and flag incomplete connections."
+    ],
+    "brandColor": "#35530E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

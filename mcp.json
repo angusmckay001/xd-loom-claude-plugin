@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "xd-loom": {
+      "type": "streamable-http",
+      "url": "https://xdloom.com/api/mcp"
+    }
+  }
+}

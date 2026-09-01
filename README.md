@@ -1,8 +1,8 @@
-# X/D Loom plugin for Claude
+# X/D Loom Agent Plugin
 
 Create, inspect, safely edit, render, and export automotive wiring diagrams in
-X/D Loom from Claude. This plugin connects Claude to X/D Loom's hosted MCP
-server and adds workflow guidance for reliable diagram changes.
+X/D Loom from compatible AI coding agents. The plugin connects to X/D Loom's
+hosted MCP server and includes workflow guidance for reliable diagram changes.
 
 All tools connect to:
 
@@ -14,34 +14,47 @@ Authentication uses X/D Loom's OAuth consent flow. This repository contains no
 client secret, bearer token, diagram data, application source, or backend
 source.
 
-## Development
+## Included
 
-From the parent directory:
+- An Agent Plugins 1.0 manifest and Streamable HTTP MCP configuration.
+- A wiring-diagrams skill for safe create, read, edit, render, and export flows.
+- GitHub Copilot agent and routing instructions for VS Code and Copilot hosts.
+- Compatibility metadata for Claude and Codex plugin hosts.
 
-```sh
-node --test xd-loom-claude-plugin/plugin.test.mjs
-claude plugin validate xd-loom-claude-plugin --strict
-claude --plugin-dir ./xd-loom-claude-plugin
+## Installation
+
+In VS Code, run **Chat: Install Plugin From Source** and enter:
+
+```text
+https://github.com/angusmckay001/xd-loom-agent-plugin
 ```
 
-Open `/mcp` in Claude Code to authenticate. Run `/reload-plugins` after changing
-the manifest or skill.
+After installation, start the X/D Loom MCP server and complete the OAuth flow
+when your agent asks you to authenticate. An X/D Loom account is required;
+available service features depend on that account's plan.
+
+## Development
+
+```sh
+node --test plugin.test.mjs
+claude plugin validate . --strict
+```
 
 ## Source and releases
 
 This repository is an automatically published projection of X/D Loom's private
-monorepo. Only the Claude manifest, remote connector reference, diagram skill,
-tests, documentation, and license are published here.
+monorepo. Only the portable plugin manifests, client compatibility metadata,
+remote connector reference, diagram skill, tests, documentation, assets, and
+licence are published here.
 
 Official releases are written by the private repository's GitHub Actions deploy
-key. Report problems through GitHub Issues or X/D Loom support. Direct changes
-to this generated repository will be replaced by the next automated
-publication.
+key. Direct changes to this generated repository will be replaced by the next
+automated publication.
 
-## License
+## Licence
 
 This plugin is proprietary software distributed under the included X/D Loom
-Plugin License Agreement. X/D Loom's Terms of Service and Privacy Policy also
+Plugin Licence Agreement. X/D Loom's Terms of Service and Privacy Policy also
 apply:
 
 - https://xdloom.com/terms-of-service
